@@ -120,7 +120,7 @@ Pomodoro com lista de tarefas, Flashcards, Resumos, Videoaulas, Calculadora de m
       <img src="img/sobre/lucas.webp" alt="Lucas Emanuel Nóbrega de Macêdo" width="130"><br>
       <b>Lucas Emanuel<br>Nóbrega de Macêdo</b><br>
       <sub>Desenvolvedor</sub><br>
-      <a href="https://github.com/macedo-hub">@macedo-hub</a>
+      <a href="https://github.com/macedev-br">@macedev-br</a>
     </td>
     <td align="center" width="220">
       <img src="img/sobre/iasmim.webp" alt="Iasmim Anahí Alves Silva" width="130"><br>
@@ -160,7 +160,7 @@ Pomodoro com lista de tarefas, Flashcards, Resumos, Videoaulas, Calculadora de m
 
 1. **Baixe o projeto**
    ```bash
-   git clone https://github.com/macedo-hub/Studay.git
+   git clone https://github.com/macedev-br/Studay.git
    ```
    Coloque a pasta dentro de `htdocs` (no XAMPP).
 

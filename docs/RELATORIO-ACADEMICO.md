@@ -243,7 +243,7 @@ fontes/          # (opcional) StarsAndLove-BottomHeavy.ttf (ou .woff2), a fonte 
 
 O front-end base do projeto continua disponível no GitHub Pages:
 
-https://macedo-hub.github.io/Studay/
+https://macedev-br.github.io/Studay/
 
 > **Observação:** o GitHub Pages é um ambiente estático e não executa PHP. Por isso, os módulos que utilizam PHP, como o Modo ENEM e o Modo Faísca, devem ser executados em um servidor compatível com PHP.
 
